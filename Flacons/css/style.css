@@ -1,4 +1,4 @@
-@font-face { font-family: 'Baloo 2'; src: url(fonts/baloo2.woff2) format('woff2'); font-weight: 500 800; font-display: swap; }
+@font-face { font-family: 'Baloo 2'; src: url(../fonts/baloo2.woff2) format('woff2'); font-weight: 500 800; font-display: swap; }
 :root {
   --night: #0e2a33; --night-2: #1d4a52; --panel: #163943;
   --cream: #fff4dc; --ink: #23303a; --ink-2: #5a5a55;
